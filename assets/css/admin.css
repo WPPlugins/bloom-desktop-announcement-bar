@@ -1,0 +1,1153 @@
+/* Admin Styles for Bloom Desktop Announcement Bar */
+
+/* ── Tabs ─────────────────────────────────────────────── */
+.bloom-desktop-tab-panel {
+    display: none; /* admin-banner.js shows the active tab */
+    max-width: 960px;
+    padding-top: 1.25rem;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #3c434a;
+}
+
+.bloom-desktop-tab-panel--wide {
+    max-width: 1240px;
+}
+
+#bloom-desktop-save-btn {
+    max-width: 960px;
+}
+
+#bloom-desktop-save-btn .submit {
+    margin: 4px 0 0;
+    padding: 0;
+}
+
+/* ── Cards ────────────────────────────────────────────── */
+.bloom-desktop-card {
+    margin-bottom: 16px;
+    padding: 20px 24px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+}
+
+.bloom-desktop-card > :last-child {
+    margin-bottom: 0;
+}
+
+.wrap .bloom-desktop-tab-panel h2 {
+    margin: 0 0 6px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #1d2327;
+}
+
+.wrap .bloom-desktop-card h3 {
+    margin: 0 0 8px;
+    padding: 0;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #1d2327;
+}
+
+.wrap .bloom-desktop-card p,
+.wrap .bloom-desktop-card li {
+    margin: 0 0 10px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.wrap .bloom-desktop-card ol,
+.wrap .bloom-desktop-card ul {
+    margin: 0 0 12px;
+    padding-left: 22px;
+}
+
+.wrap .bloom-desktop-card ol { list-style: decimal; }
+.wrap .bloom-desktop-card ul { list-style: disc; }
+
+.wrap .bloom-desktop-card li {
+    margin-bottom: 6px;
+    padding-left: 2px;
+}
+
+.wrap .bloom-desktop-card .form-table {
+    margin: 4px 0 0;
+    border-top: 1px solid #f0f0f1;
+}
+
+.wrap .bloom-desktop-card .form-table th {
+    width: 190px;
+    padding: 16px 16px 16px 0;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #1d2327;
+}
+
+.wrap .bloom-desktop-card .form-table td {
+    padding: 14px 0;
+    font-size: 14px;
+}
+
+.wrap .bloom-desktop-card .form-table tr + tr th,
+.wrap .bloom-desktop-card .form-table tr + tr td {
+    border-top: 1px solid #f0f0f1;
+}
+
+.wrap .bloom-desktop-card .form-table .description {
+    margin: 6px 0 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #646970;
+}
+
+@media screen and (max-width: 782px) {
+    .wrap .bloom-desktop-card .form-table th {
+        width: auto;
+        padding-bottom: 0;
+    }
+
+    .wrap .bloom-desktop-card .form-table tr + tr td {
+        border-top: 0;
+    }
+}
+
+/* ── Code ─────────────────────────────────────────────── */
+.wrap .bloom-desktop-card .bloom-desktop-code {
+    display: block;
+    margin: 6px 0 12px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #1d2327;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    user-select: all;
+}
+
+.wrap .bloom-desktop-card .bloom-desktop-code--block {
+    white-space: pre;
+    tab-size: 4;
+    overflow-x: auto;
+}
+
+/* ── Guide tab ────────────────────────────────────────── */
+.bloom-desktop-guide-intro {
+    margin-bottom: 20px;
+}
+
+.wrap .bloom-desktop-guide-intro p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.bloom-desktop-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+}
+
+.bloom-desktop-guide-tag {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #2271b1;
+    background: #f0f6fc;
+    border-radius: 3px;
+}
+
+.wrap .bloom-desktop-tab-note {
+    margin: 0 0 16px;
+}
+
+.wrap .bloom-desktop-tab-note p {
+    font-size: 14px;
+}
+
+/* ── Banner list ──────────────────────────────────────── */
+.post-type-bloom_desktop_banner .column-bloom_desktop_announcement_bar_position {
+    width: 190px;
+}
+
+.post-type-bloom_desktop_banner .column-bloom_desktop_announcement_bar_state {
+    width: 230px;
+}
+
+.post-type-bloom_desktop_banner .column-bloom_desktop_announcement_bar_shortcode {
+    width: 260px;
+}
+
+.bloom-desktop-announcement-bar-list-shortcode {
+    width: 100%;
+    max-width: 240px;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 12px;
+    background: #f6f7f7;
+}
+
+/* Where the banner stands: showing, scheduled or off. */
+.bloom-desktop-announcement-bar-state-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #1d2327;
+}
+
+.bloom-desktop-announcement-bar-state-badge::before {
+    content: "";
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #8c8f94;
+}
+
+.bloom-desktop-announcement-bar-state-badge--on::before        { background: #00a32a; }
+.bloom-desktop-announcement-bar-state-badge--scheduled::before { background: #dba617; }
+
+.bloom-desktop-announcement-bar-state {
+    margin: 0 0 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+/* ── Banner editor ────────────────────────────────────── */
+.bloom-desktop-announcement-bar-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 6px 0 4px;
+}
+
+.bloom-desktop-announcement-bar-panel [hidden],
+.bloom-desktop-announcement-bar-look [hidden] {
+    display: none !important;
+}
+
+.bloom-desktop-announcement-bar-text-field .wp-editor-wrap {
+    margin-top: 2px;
+}
+
+.bloom-desktop-announcement-bar-text-field .description {
+    margin: 0;
+}
+
+/* The preview stays in view while the fields below change, on screens tall enough. */
+@media screen and (min-height: 820px) and (min-width: 851px) {
+    #bloom_desktop_announcement_bar_preview {
+        position: sticky;
+        top: 32px;
+        z-index: 20;
+        box-shadow: 0 6px 16px -10px rgba(0, 0, 0, 0.25);
+    }
+}
+
+#bloom_desktop_announcement_bar_preview .inside {
+    margin: 0;
+    padding: 0;
+}
+
+#bloom_desktop_announcement_bar_preview .bloom-desktop-announcement-bar-preview {
+    border: 0;
+    border-radius: 0;
+}
+
+/* ── Fields ───────────────────────────────────────────── */
+.bloom-desktop-announcement-bar-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    font-size: 13px;
+    color: #1d2327;
+}
+
+.bloom-desktop-announcement-bar-field > label,
+.bloom-desktop-announcement-bar-field-label {
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.bloom-desktop-announcement-bar-field input[type="text"],
+.bloom-desktop-announcement-bar-field input[type="url"],
+.bloom-desktop-announcement-bar-field input[type="number"],
+.bloom-desktop-announcement-bar-field input[type="datetime-local"],
+.bloom-desktop-announcement-bar-field select,
+.bloom-desktop-announcement-bar-field textarea {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.bloom-desktop-announcement-bar-field.bloom-desktop-announcement-bar-field--short input {
+    max-width: 120px;
+}
+
+.bloom-desktop-announcement-bar-field .description,
+.bloom-desktop-announcement-bar-section > .description {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #646970;
+}
+
+.bloom-desktop-announcement-bar-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+}
+
+.bloom-desktop-announcement-bar-check input {
+    margin: 0;
+}
+
+.bloom-desktop-announcement-bar-field-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px 16px;
+    align-items: start;
+}
+
+/* ── Sections ─────────────────────────────────────────── */
+.bloom-desktop-announcement-bar-section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+    padding: 14px 16px 16px;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    background: #fff;
+}
+
+/* ── Buttons, added one at a time ─────────────────────── */
+.bloom-desktop-announcement-bar-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.bloom-desktop-announcement-bar-button-slot .bloom-desktop-announcement-bar-section {
+    position: relative;
+}
+
+.bloom-desktop-announcement-bar-button-slot .bloom-desktop-announcement-bar-button-remove {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 12px;
+}
+
+.bloom-desktop-announcement-bar-button-add {
+    margin: 0;
+}
+
+.bloom-desktop-announcement-bar-button-add .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.wrap .bloom-desktop-announcement-bar-section .bloom-desktop-announcement-bar-section-title,
+.bloom-desktop-announcement-bar-section .bloom-desktop-announcement-bar-section-title {
+    margin: 0 0 -2px;
+    padding: 0 0 10px;
+    border-bottom: 1px solid #f0f0f1;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #646970;
+}
+
+/* ── Tiles (radio buttons drawn as cards) ─────────────── */
+.bloom-desktop-announcement-bar-tiles {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.bloom-desktop-announcement-bar-tiles legend {
+    margin: 0 0 8px;
+    padding: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.bloom-desktop-announcement-bar-tiles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.bloom-desktop-announcement-bar-tile {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bloom-desktop-announcement-bar-tile:hover {
+    border-color: #8c8f94;
+}
+
+/* The radio stays in the page for keyboards and screen readers; the tile shows its state. */
+.bloom-desktop-announcement-bar-tile input[type="radio"] {
+    position: absolute;
+    z-index: 1;
+    top: 8px;
+    right: 8px;
+    margin: 0;
+}
+
+.bloom-desktop-announcement-bar-tile:has(input:checked) {
+    border-color: var(--wp-admin-theme-color, #2271b1);
+    box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #2271b1);
+    background: #f6f9fc;
+}
+
+.bloom-desktop-announcement-bar-tile:has(input:focus-visible) {
+    outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+    outline-offset: 2px;
+}
+
+.bloom-desktop-announcement-bar-tile-label {
+    padding-right: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #1d2327;
+}
+
+.bloom-desktop-announcement-bar-tile-description {
+    font-size: 12px;
+    line-height: 1.45;
+    color: #646970;
+}
+
+.bloom-desktop-announcement-bar-tile-art {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.bloom-desktop-announcement-bar-tiles--pages .bloom-desktop-announcement-bar-tiles-grid {
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+}
+
+.bloom-desktop-announcement-bar-tiles--pages .dashicons {
+    width: 24px;
+    height: 24px;
+    font-size: 24px;
+    color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.bloom-desktop-announcement-bar-exceptions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.bloom-desktop-announcement-bar-choose {
+    margin: 0;
+    padding: 10px 12px;
+    border-left: 4px solid #d63638;
+    background: #fcf0f1;
+    font-weight: 600;
+    color: #8a2424;
+}
+
+/* Where it shows, next to the Publish button. */
+.bloom-desktop-announcement-bar-summary p {
+    margin: 0 0 8px;
+}
+
+.bloom-desktop-announcement-bar-summary strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    color: #646970;
+}
+
+.bloom-desktop-announcement-bar-summary span {
+    font-weight: 600;
+    color: #1d2327;
+    overflow-wrap: anywhere;
+}
+
+.bloom-desktop-announcement-bar-placed {
+    margin: 12px 0;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f1;
+}
+
+.bloom-desktop-announcement-bar-placed ul {
+    margin: 6px 0 0 16px;
+    list-style: disc;
+}
+
+/* Compact tiles: one line each. */
+.bloom-desktop-announcement-bar-tiles--compact .bloom-desktop-announcement-bar-tiles-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+}
+
+.bloom-desktop-announcement-bar-tiles--compact .bloom-desktop-announcement-bar-tile {
+    flex-direction: row;
+    align-items: center;
+    padding: 9px 10px;
+}
+
+.bloom-desktop-announcement-bar-tiles--compact .bloom-desktop-announcement-bar-tile input[type="radio"] {
+    position: static;
+}
+
+.bloom-desktop-announcement-bar-tiles--compact .bloom-desktop-announcement-bar-tile-label {
+    padding-right: 0;
+    font-weight: 500;
+}
+
+/* Icons: a grid of square tiles. */
+.bloom-desktop-announcement-bar-tiles--icons .bloom-desktop-announcement-bar-tiles-grid {
+    grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+    gap: 8px;
+}
+
+.bloom-desktop-announcement-bar-tiles--icons .bloom-desktop-announcement-bar-tile {
+    align-items: center;
+    gap: 2px;
+    padding: 10px 6px 8px;
+    text-align: center;
+}
+
+.bloom-desktop-announcement-bar-tiles--icons .bloom-desktop-announcement-bar-tile input[type="radio"] {
+    top: 6px;
+    right: 6px;
+    width: 14px;
+    height: 14px;
+    min-width: 14px;
+}
+
+.bloom-desktop-announcement-bar-tiles--icons .bloom-desktop-announcement-bar-tile input[type="radio"]::before {
+    width: 6px;
+    height: 6px;
+    margin: 3px;
+}
+
+.bloom-desktop-announcement-bar-tiles--icons .bloom-desktop-announcement-bar-tile-label {
+    padding: 0;
+    font-size: 11px;
+    font-weight: 500;
+    color: #50575e;
+}
+
+.bloom-desktop-announcement-bar-tiles--icons svg {
+    display: block;
+    width: 26px;
+    height: 26px;
+    margin: 2px auto 0;
+    fill: none;
+    stroke: #1d2327;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Style swatches: a small banner in the colors of each style. */
+.bloom-desktop-announcement-bar-tiles--styles .bloom-desktop-announcement-bar-tiles-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+}
+
+.bloom-desktop-announcement-bar-swatch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 34px;
+    border-radius: 5px;
+}
+
+.bloom-desktop-announcement-bar-swatch-line {
+    width: 38%;
+    height: 5px;
+    border-radius: 3px;
+    background: currentColor;
+    opacity: 0.9;
+}
+
+.bloom-desktop-announcement-bar-swatch-button {
+    width: 20%;
+    height: 12px;
+    border-radius: 3px;
+}
+
+/* Position drawings: a tiny page with the banner where it goes. */
+.bloom-desktop-announcement-bar-tiles--positions .bloom-desktop-announcement-bar-tiles-grid {
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+}
+
+.bloom-desktop-announcement-bar-mock {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: 64px;
+    padding: 6px;
+    overflow: hidden;
+    border: 1px solid #dcdcde;
+    border-radius: 5px;
+    background: #f6f7f7;
+}
+
+.bloom-desktop-announcement-bar-mock-bar {
+    flex-shrink: 0;
+    height: 9px;
+    border-radius: 2px;
+    background: var(--wp-admin-theme-color, #2271b1);
+}
+
+.bloom-desktop-announcement-bar-mock-header {
+    flex-shrink: 0;
+    height: 7px;
+    border-radius: 2px;
+    background: #c3c4c7;
+}
+
+.bloom-desktop-announcement-bar-mock-lines {
+    flex: 1;
+    border-radius: 2px;
+    background: repeating-linear-gradient(180deg, #dcdcde 0 3px, transparent 3px 8px);
+}
+
+.bloom-desktop-announcement-bar-mock--top .bloom-desktop-announcement-bar-mock-bar {
+    order: -1;
+}
+
+.bloom-desktop-announcement-bar-mock--sticky .bloom-desktop-announcement-bar-mock-bar {
+    order: -1;
+    box-shadow: 0 3px 0 -1px rgba(34, 113, 177, 0.25), 0 6px 0 -2px rgba(34, 113, 177, 0.15);
+}
+
+.bloom-desktop-announcement-bar-mock--bottom .bloom-desktop-announcement-bar-mock-bar {
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    left: 6px;
+}
+
+.bloom-desktop-announcement-bar-mock--selector .bloom-desktop-announcement-bar-mock-header {
+    order: -2;
+    height: 20px;
+    padding: 3px;
+    background: #c3c4c7;
+}
+
+.bloom-desktop-announcement-bar-mock--selector .bloom-desktop-announcement-bar-mock-bar {
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    left: 9px;
+    height: 7px;
+}
+
+
+
+/* ── Image ────────────────────────────────────────────── */
+.bloom-desktop-announcement-bar-image-field {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+}
+
+.bloom-desktop-announcement-bar-image-field .description {
+    flex-basis: 100%;
+    margin: 0;
+    font-size: 12px;
+}
+
+.bloom-desktop-announcement-bar-image-preview:empty {
+    display: none;
+}
+
+.bloom-desktop-announcement-bar-image-preview img {
+    display: block;
+    width: auto;
+    max-width: 96px;
+    height: 48px;
+    object-fit: contain;
+    padding: 4px;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    background: #f6f7f7;
+}
+
+/* ── Pages ────────────────────────────────────────────── */
+.bloom-desktop-announcement-bar-pages {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bloom-desktop-announcement-bar-page-search {
+    max-width: 320px;
+}
+
+.bloom-desktop-announcement-bar-page-list {
+    display: flex;
+    flex-direction: column;
+    max-height: 340px;
+    margin: 0;
+    padding: 4px 0;
+    overflow-y: auto;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+}
+
+.bloom-desktop-announcement-bar-page-list label {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 8px;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.bloom-desktop-announcement-bar-page-group + .bloom-desktop-announcement-bar-page-group {
+    margin-top: 4px;
+    border-top: 1px solid #f0f0f1;
+}
+
+.bloom-desktop-announcement-bar-page-group-title {
+    padding: 10px 12px 4px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #646970;
+}
+
+.bloom-desktop-announcement-bar-page-all span:first-of-type {
+    font-weight: 600;
+}
+
+.bloom-desktop-announcement-bar-page-list .description {
+    margin: 0;
+    font-size: 12px;
+}
+
+.bloom-desktop-announcement-bar-page-list p.description {
+    padding: 4px 12px 8px;
+}
+
+.bloom-desktop-announcement-bar-page-list label:hover {
+    background: #f6f7f7;
+}
+
+.bloom-desktop-announcement-bar-page-list label[hidden] {
+    display: none;
+}
+
+.bloom-desktop-announcement-bar-page-list input {
+    margin: 0;
+}
+
+.bloom-desktop-announcement-bar-page-list code {
+    padding: 0 4px;
+    font-size: 11px;
+    color: #646970;
+    background: #f0f0f1;
+}
+
+.bloom-desktop-announcement-bar-badge {
+    padding: 0 6px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 18px;
+    color: #2271b1;
+    background: #f0f6fc;
+    border-radius: 3px;
+}
+
+.bloom-desktop-announcement-bar-shortcode-hint p {
+    margin: 0;
+    padding: 10px 12px;
+    font-size: 12px;
+    color: #50575e;
+    background: #f6f7f7;
+    border-radius: 4px;
+}
+
+/* ── Shortcode box ────────────────────────────────────── */
+.bloom-desktop-announcement-bar-shortcode {
+    display: flex;
+    gap: 6px;
+}
+
+.bloom-desktop-announcement-bar-shortcode input {
+    flex: 1;
+    min-width: 0;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 12px;
+    background: #f6f7f7;
+}
+
+.bloom-desktop-announcement-bar-copied:not(:empty) {
+    display: block;
+    margin-top: 6px;
+    color: #00a32a;
+}
+
+/* ── Design: heading with the reset button ────────────── */
+.bloom-desktop-announcement-bar-look-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px 24px;
+}
+
+.wrap .bloom-desktop-announcement-bar-look-head p,
+.bloom-desktop-announcement-bar-look-head .description {
+    margin: 0;
+}
+
+.bloom-desktop-announcement-bar-reset {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    max-width: 320px;
+}
+
+.bloom-desktop-announcement-bar-reset .button,
+.bloom-desktop-announcement-bar-devices .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* WordPress sizes button icons for 20px; at 16px that pushes the glyph down. */
+.wp-core-ui .bloom-desktop-announcement-bar-button-add .button .dashicons,
+.wp-core-ui .bloom-desktop-announcement-bar-reset .button .dashicons,
+.wp-core-ui .bloom-desktop-announcement-bar-devices .button .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.bloom-desktop-announcement-bar-reset-status {
+    font-size: 12px;
+    text-align: right;
+}
+
+.bloom-desktop-announcement-bar-reset-status:empty {
+    display: none;
+}
+
+.bloom-desktop-announcement-bar-look {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.bloom-desktop-announcement-bar-color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 14px 16px;
+}
+
+/* ── Settings: fields beside the live preview ─────────── */
+.bloom-desktop-announcement-bar-look-layout {
+    display: grid;
+    grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);
+    gap: 28px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #f0f0f1;
+}
+
+.bloom-desktop-announcement-bar-look-layout .bloom-desktop-announcement-bar-preview {
+    position: sticky;
+    top: 48px;
+    align-self: start;
+}
+
+.bloom-desktop-announcement-bar-look-layout .bloom-desktop-announcement-bar-field-grid,
+.bloom-desktop-announcement-bar-look-layout .bloom-desktop-announcement-bar-color-grid {
+    grid-template-columns: 1fr 1fr;
+}
+
+@media screen and (max-width: 1100px) {
+    .bloom-desktop-announcement-bar-look-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .bloom-desktop-announcement-bar-look-layout .bloom-desktop-announcement-bar-preview {
+        position: static;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .bloom-desktop-announcement-bar-look-layout .bloom-desktop-announcement-bar-field-grid,
+    .bloom-desktop-announcement-bar-look-layout .bloom-desktop-announcement-bar-color-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ── Live preview ─────────────────────────────────────── */
+.bloom-desktop-announcement-bar-preview {
+    min-width: 0;
+    padding: 14px 16px 16px;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    background: #f6f7f7;
+}
+
+.bloom-desktop-announcement-bar-preview-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.bloom-desktop-announcement-bar-preview-head > div:first-of-type {
+    flex: 1 1 220px;
+}
+
+.bloom-desktop-announcement-bar-preview-head > .dashicons {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #e5eef7;
+    background: color-mix(in srgb, var(--wp-admin-theme-color, #2271b1) 12%, #fff);
+    color: var(--wp-admin-theme-color, #2271b1);
+    font-size: 18px;
+    line-height: 32px;
+    text-align: center;
+}
+
+.bloom-desktop-announcement-bar-preview .bloom-desktop-announcement-bar-preview-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 2px;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #1d2327;
+}
+
+.bloom-desktop-announcement-bar-preview-head .description {
+    margin: 0;
+    font-size: 12px;
+}
+
+.bloom-desktop-announcement-bar-live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #00a32a;
+    box-shadow: 0 0 0 0 rgba(0, 163, 42, 0.5);
+    animation: bloom-desktop-announcement-bar-live 2s ease-out infinite;
+}
+
+@keyframes bloom-desktop-announcement-bar-live {
+    0%   { box-shadow: 0 0 0 0 rgba(0, 163, 42, 0.5); }
+    70%  { box-shadow: 0 0 0 6px rgba(0, 163, 42, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0, 163, 42, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bloom-desktop-announcement-bar-live-dot {
+        animation: none;
+    }
+}
+
+.bloom-desktop-announcement-bar-devices {
+    display: inline-flex;
+    gap: 4px;
+}
+
+.wp-core-ui .bloom-desktop-announcement-bar-devices .button[aria-pressed="true"] {
+    color: #fff;
+    background: var(--wp-admin-theme-color, #2271b1);
+    border-color: var(--wp-admin-theme-color, #2271b1);
+}
+
+/* The stage: a small page with a header, so the banner is seen in context. */
+.bloom-desktop-announcement-bar-preview-stage {
+    margin-top: 12px;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    background:
+        linear-gradient(#fff, #fff) top / 100% 100% no-repeat;
+}
+
+.bloom-desktop-announcement-bar-preview-page {
+    position: relative;
+    min-height: 120px;
+    margin: 0 auto;
+    padding-bottom: 76px;
+    background:
+        linear-gradient(90deg, transparent 18px, #e5e7eb 18px, #e5e7eb 30%, transparent 30%) left bottom 52px / 100% 8px no-repeat,
+        linear-gradient(90deg, transparent 18px, #eef0f2 18px, #eef0f2 70%, transparent 70%) left bottom 34px / 100% 6px no-repeat,
+        linear-gradient(90deg, transparent 18px, #eef0f2 18px, #eef0f2 55%, transparent 55%) left bottom 20px / 100% 6px no-repeat,
+        #fff;
+    transition: max-width 0.2s ease;
+}
+
+.bloom-desktop-announcement-bar-preview--mobile .bloom-desktop-announcement-bar-preview-page {
+    max-width: 390px;
+    border-right: 1px solid #dcdcde;
+    border-left: 1px solid #dcdcde;
+}
+
+/* In the preview the banner is always drawn in place, without moving or animating. */
+.bloom-desktop-announcement-bar-preview-page .bloom-desktop-banner {
+    animation: none !important;
+}
+
+.bloom-desktop-announcement-bar-preview-page .bloom-desktop-banner--inline {
+    width: auto;
+    margin: 16px;
+}
+
+.bloom-desktop-announcement-bar-preview-empty {
+    margin: 0;
+    padding: 24px 16px;
+    font-size: 13px;
+    color: #646970;
+    text-align: center;
+}
+
+/* Contrast warnings, below the preview. */
+.bloom-desktop-announcement-bar-contrast-list:empty {
+    display: none;
+}
+
+.bloom-desktop-announcement-bar-contrast-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.bloom-desktop-announcement-bar-contrast {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1px solid #d63638;
+    border-left-width: 6px;
+    border-radius: 4px;
+    background: #fcf0f1;
+    color: #1d2327;
+    font-size: 13px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.bloom-desktop-announcement-bar-contrast .dashicons {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    font-size: 24px;
+    line-height: 1;
+    color: #d63638;
+}
+
+.bloom-desktop-announcement-bar-contrast-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.bloom-desktop-announcement-bar-contrast-text strong {
+    display: block;
+    font-size: 14px;
+    color: #8a2424;
+}
+
+.bloom-desktop-announcement-bar-contrast .button {
+    flex-shrink: 0;
+}
+
+/* ── Color picker ─────────────────────────────────────── */
+/* The color button is a field, not an action: grey like the other fields,
+   blue only on hover and focus. */
+.wp-core-ui .bloom-desktop-announcement-bar-color-field .wp-color-result {
+    border-color: #8c8f94;
+}
+
+.wp-core-ui .bloom-desktop-announcement-bar-color-field .wp-color-result:hover,
+.wp-core-ui .bloom-desktop-announcement-bar-color-field .wp-color-result:focus {
+    border-color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.bloom-desktop-announcement-bar-color-field .bloom-desktop-announcement-bar-field-label {
+    font-weight: 500;
+}
+
+.bloom-desktop-announcement-bar-color-field .wp-picker-container {
+    display: block;
+}
+
+/* Hex field, Clear and Done on one row, with room between them */
+.bloom-desktop-announcement-bar-color-field .wp-picker-container .wp-picker-input-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 0 6px;
+    vertical-align: top;
+}
+
+.bloom-desktop-announcement-bar-color-field .wp-picker-container .wp-picker-input-wrap.hidden {
+    display: none;
+}
+
+.bloom-desktop-announcement-bar-color-field .wp-picker-input-wrap label {
+    margin: 0;
+}
+
+.bloom-desktop-announcement-bar-color-field .wp-picker-container input[type="text"].wp-color-picker {
+    width: 84px;
+    margin: 0;
+    font-family: Consolas, Monaco, monospace;
+}
+
+.bloom-desktop-announcement-bar-color-field .wp-picker-input-wrap .button {
+    width: auto;
+    margin: 0;
+    min-height: 30px;
+    padding: 0 10px;
+    line-height: 28px;
+}
+
+.bloom-desktop-announcement-bar-color-field .wp-picker-holder {
+    position: relative;
+    z-index: 30;
+    margin-top: 8px;
+}
